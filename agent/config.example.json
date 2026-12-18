@@ -1,0 +1,25 @@
+{
+  "supabaseUrl": "https://ВАШ-ПРОЕКТ.supabase.co",
+  "supabaseAnonKey": "ВАШ_ANON_PUBLIC_КЛЮЧ",
+  "inviteCode": "ABC123",
+  "scannerEmail": "scanner@home.local",
+  "scannerPassword": "придумайте-длинный-пароль",
+  "intervalSeconds": 60,
+  "pingTimeoutMs": 700,
+  "maxConcurrentPings": 40,
+  "checkLogEveryMinutes": 15,
+  "retentionDays": 30,
+  "resolveHostnames": true,
+  "subnet": "",
+  "speedTestEnabled": true,
+  "speedTestIntervalMinutes": 60,
+  "arrivalNotify": true,
+
+  "telegramBotToken": "",
+  "monitorUrl": "https://astra-home.netlify.app",
+  "monitorIntervalSeconds": 60,
+  "monitorTimeoutMs": 10000,
+  "monitorFailThreshold": 2,
+  "backupEnabled": true,
+  "backupIntervalDays": 7
+}

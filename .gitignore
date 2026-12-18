@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.tsbuildinfo
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.vite
+agent/config.json
+agent/.session.json
+agent/.bot-session.json
+agent/.bot-state.json

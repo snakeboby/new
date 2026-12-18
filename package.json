@@ -1,0 +1,39 @@
+{
+  "name": "astra-home",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Astra Home — offline-first PWA для семьи: покупки, задачи, заметки, домашняя сеть",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit false --emitDeclarationOnly false",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "icons": "node scripts/generate-icons.mjs",
+    "scan": "node agent/scan.mjs",
+    "scan:dry": "node agent/scan.mjs --dry-run",
+    "scan:once": "node agent/scan.mjs --once",
+    "bot": "node agent/bot.mjs",
+    "bot:check": "node agent/bot.mjs --once"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "idb": "^8.0.4",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.14",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
